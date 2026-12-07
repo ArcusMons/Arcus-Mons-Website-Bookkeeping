@@ -593,6 +593,15 @@ a, button, summary, [role="button"] {
 }
 .hero-reassure svg { color: var(--blue-300); flex: 0 0 auto; margin-top: .28rem; }
 
+/* Certification badge beside the reassurance line */
+.hero-proof { display: flex; align-items: center; gap: .9rem; }
+.hero-cert { flex: none; display: block; border-radius: 10px; }
+.hero-cert img { width: 64px; height: auto; display: block; transition: transform .2s ease; }
+.hero-cert:hover img { transform: translateY(-2px); }
+.hero-cert-line { margin: 0 0 .3rem; font-weight: 600; font-size: 1rem; }
+.hero-cert-line a { color: var(--white); text-decoration: underline; text-decoration-color: rgba(143, 180, 214, .5); text-underline-offset: 3px; }
+.hero-cert-line a:hover { text-decoration-color: var(--white); }
+
 /* Hero product panel */
 .hero-panel {
   position: relative;
@@ -1177,6 +1186,49 @@ a, button, summary, [role="button"] {
   padding-top: 1.25rem;
   border-top: 1px solid var(--rule);
   font-size: 1rem;
+}
+
+/* Certification badge: homepage trust section and Nick's About card */
+.cert-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  max-width: 40rem;
+  margin: clamp(2rem, 4vw, 2.75rem) auto 0;
+}
+.cert-badge { flex: none; display: block; border-radius: 12px; }
+.cert-badge img { width: 112px; height: auto; transition: transform .2s ease; }
+.cert-badge:hover img { transform: translateY(-2px); }
+.cert-text { margin: 0; color: var(--slate); font-size: 1rem; }
+.cert-text strong { display: block; color: var(--navy-800); font-size: 1.0625rem; }
+.cert-text a { white-space: nowrap; }
+
+.team-cert {
+  display: flex;
+  align-items: center;
+  gap: .9rem;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  color: var(--navy-800);
+  font-weight: 600;
+  text-decoration: none;
+  line-height: 1.35;
+}
+.team-cert img { flex: none; width: 76px; height: auto; }
+.team-cert-link {
+  display: block;
+  margin-top: .2rem;
+  font-weight: 400;
+  font-size: .9375rem;
+  color: var(--blue-500);
+  text-decoration: underline;
+}
+.team-cert:hover .team-cert-link { color: var(--navy-800); }
+
+@media (max-width: 480px) {
+  .cert-row { flex-direction: column; text-align: center; gap: .9rem; }
 }
 
 /* --------------------------------------------------------------------------
