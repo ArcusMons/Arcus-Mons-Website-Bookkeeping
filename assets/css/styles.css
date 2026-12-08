@@ -596,7 +596,7 @@ a, button, summary, [role="button"] {
 /* Certification badge beside the reassurance line */
 .hero-proof { display: flex; align-items: center; gap: .9rem; }
 .hero-cert { flex: none; display: block; border-radius: 10px; }
-.hero-cert img { width: 64px; height: auto; display: block; transition: transform .2s ease; }
+.hero-cert img { width: 128px; height: auto; display: block; transition: transform .2s ease; }
 .hero-cert:hover img { transform: translateY(-2px); }
 .hero-cert-line { margin: 0 0 .3rem; font-weight: 600; font-size: 1rem; }
 .hero-cert-line a { color: var(--white); text-decoration: underline; text-decoration-color: rgba(143, 180, 214, .5); text-underline-offset: 3px; }
@@ -1198,7 +1198,7 @@ a, button, summary, [role="button"] {
   margin: clamp(2rem, 4vw, 2.75rem) auto 0;
 }
 .cert-badge { flex: none; display: block; border-radius: 12px; }
-.cert-badge img { width: 112px; height: auto; transition: transform .2s ease; }
+.cert-badge img { width: 168px; height: auto; transition: transform .2s ease; }
 .cert-badge:hover img { transform: translateY(-2px); }
 .cert-text { margin: 0; color: var(--slate); font-size: 1rem; }
 .cert-text strong { display: block; color: var(--navy-800); font-size: 1.0625rem; }
