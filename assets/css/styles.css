@@ -594,10 +594,11 @@ a, button, summary, [role="button"] {
 .hero-reassure svg { color: var(--blue-300); flex: 0 0 auto; margin-top: .28rem; }
 
 /* Certification badge beside the reassurance line */
-.hero-proof { display: flex; align-items: center; gap: .9rem; }
+/* Three badges fill the hero column, so the text sits below them */
+.hero-proof { display: flex; flex-direction: column; align-items: flex-start; gap: .9rem; }
 .cert-badges { flex: none; display: flex; align-items: center; gap: 0; }
 .hero-cert { flex: none; display: block; border-radius: 10px; }
-.hero-cert img { width: 128px; height: auto; display: block; transition: transform .2s ease; }
+.hero-cert img { width: min(128px, calc((100vw - 3rem) / 3)); height: auto; display: block; transition: transform .2s ease; }
 .hero-cert:hover img { transform: translateY(-2px); }
 .hero-cert-line { margin: 0 0 .3rem; font-weight: 600; font-size: 1rem; }
 .hero-cert-line a { color: var(--white); text-decoration: underline; text-decoration-color: rgba(143, 180, 214, .5); text-underline-offset: 3px; }
@@ -1195,11 +1196,11 @@ a, button, summary, [role="button"] {
   align-items: center;
   justify-content: center;
   gap: 1.25rem;
-  max-width: 50rem;
+  max-width: 60rem;
   margin: clamp(2rem, 4vw, 2.75rem) auto 0;
 }
 .cert-badge { flex: none; display: block; border-radius: 12px; }
-.cert-badge img { width: 168px; height: auto; transition: transform .2s ease; }
+.cert-badge img { width: min(168px, calc((100vw - 3rem) / 3)); height: auto; transition: transform .2s ease; }
 .cert-badge:hover img { transform: translateY(-2px); }
 .cert-text { margin: 0; color: var(--slate); font-size: 1rem; }
 .cert-text strong { display: block; color: var(--navy-800); font-size: 1.0625rem; }
@@ -1207,7 +1208,8 @@ a, button, summary, [role="button"] {
 
 .team-cert {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
   gap: .9rem;
   margin-top: 1.25rem;
   padding-top: 1.25rem;
@@ -1231,13 +1233,8 @@ a, button, summary, [role="button"] {
   color: var(--slate);
 }
 
-@media (max-width: 480px) {
+@media (max-width: 900px) {
   .cert-row { flex-direction: column; text-align: center; gap: .9rem; }
-  .cert-badge img { width: 132px; }
-  /* Two hero badges plus text no longer fit in one row: badges above, text below */
-  .hero-proof { flex-wrap: wrap; }
-  .hero-cert img { width: 112px; }
-  .team-cert { flex-direction: column; align-items: flex-start; }
 }
 
 /* --------------------------------------------------------------------------
